@@ -416,8 +416,14 @@
         </xsl:choose>
     </xsl:template>
 
-    <xsl:template match="ab[g]">
-        <span class="upright">
+    <xsl:template match="ab[not(@type)][g]">
+        <span class="gb-upright">
+            <xsl:apply-templates select="g|ab"/>
+        </span>
+    </xsl:template>
+    
+    <xsl:template match="ab[@type='group'][g]">
+        <span class="gb-normal">
             <xsl:apply-templates select="g"/>
         </span>
     </xsl:template>

@@ -585,13 +585,17 @@ span.hi {
 .smufl-glyph {
     height: 1em;
     padding-bottom: 0.1em;
+    width: 1em;
+    align-self: center;
 }
 
 .smufl-like-letter {
     height: 1em;
     padding-bottom: 0.1em;
     font-size: larger;
-    font-weight: 700;
+    font-weight: 500;
+    writing-mode: horizontal-bt;
+    align-self: center;
 }
 
 hr.jra_pb-text {
@@ -621,13 +625,19 @@ hr.jra_pb-text:before {
     transform: translate(-50%, -50%);
 }
 
-span.upright {
+span.gb-upright {
     writing-mode: vertical-lr;
     text-orientation: upright;
     flex-direction: row-reverse;
     display: inline-flex;
     line-height: 1em;
-    width: 1em;
+   
+}
+
+span.gb-normal {
+    writing-mode: horizontal-tb;
+    display: inline-flex;
+    line-height: 1em;
 }
 
 /* Writing TOC Styles */
