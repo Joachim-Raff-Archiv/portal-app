@@ -3354,7 +3354,7 @@ declare function app:registryWritings($node as node(), $model as map(*)) {
 
     let $writingsAlpha := for $writing in $writings
                             let $writingID := $writing/@xml:id/string()
-                            let $title := $writing//tei:sourceDesc//tei:title[1]/text()
+                            let $title := ($writing//tei:sourceDesc//tei:title)[1]/text()
                             let $initial := substring(raffShared:replaceCutArticlesForSort($title), 1, 1)
                             let $author := $writing//tei:sourceDesc//tei:author[1]
                             let $pubPlace := $writing//tei:sourceDesc//tei:imprint/tei:pubPlace[1]
